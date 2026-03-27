@@ -1,0 +1,400 @@
+@import url("https://fonts.googleapis.com/css2?family=Mukta:wght@200;300;400;500;600;700;800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&family=Shizuru&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --main-color: #d4fafa;
+  --main-font: Shizuru;
+  --secondary-font: Saira;
+  --secondary-white-transparance: #ffffffb7;
+  --border-color: #9dcaeb;
+  --button-color: #ffd001;
+  --input-bgcolor: #c3eefa;
+  --normal-font: Poppins;
+  --secondary-white: #ffffff7d;
+  --white: #fff;
+  --good-status-bg: rgba(9, 155, 9, 0.632);
+  --bad-status-bg: rgba(251, 183, 11, 0.955);
+}
+.good {
+  background: var(--good-status-bg);
+}
+.bad {
+  background: var(--bad-status-bg);
+}
+
+img {
+  height: 40px;
+  width: 40px;
+}
+a {
+  text-decoration: none;
+  color: #000;
+}
+button {
+  cursor: pointer;
+}
+table {
+  border-spacing: 0em 1em;
+}
+
+td {
+  font-family: var(--normal-font);
+  padding-right: 20px;
+}
+
+.main-header {
+  display: grid;
+  grid-template-columns: 1fr 3fr 1fr;
+  justify-content: center;
+  align-items: center;
+  height: 80px;
+  background-color: var(--main-color);
+}
+
+.left,
+.middle,
+.right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* left start */
+
+.left .left-header-logo img {
+  height: 60px;
+  width: 80px;
+  border-radius: 50%;
+}
+.left .left-header-text h2 {
+  font-family: var(--main-font);
+  font-size: 20px;
+}
+
+/* left end */
+
+/* middle start */
+.middle .middle-search input {
+  width: 500px;
+  height: 40px;
+  border: none;
+  background: var(--input-bgcolor);
+  font-size: 14px;
+  font-weight: 600;
+  font-family: var(--normal-font);
+  padding: 0px 10px;
+  text-decoration: none;
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+  border: 1px solid var(--border-color);
+}
+.middle .middle-search input:focus {
+  outline: none;
+}
+.middle .search-logo button {
+  height: 40px;
+  width: 40px;
+  background: var(--secondary-white);
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+  border-right: 1px solid var(--border-color);
+  border-left: none;
+  background: var(--input-bgcolor);
+}
+.middle .search-logo button img {
+  height: 15px;
+  width: 15px;
+}
+/* middle end */
+
+/* right start */
+.right .right-location-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--button-color);
+  padding: 5px 10px;
+  border-radius: 4px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  column-gap: 10px;
+}
+.right .right-location-button img {
+  height: 20px;
+  width: 20px;
+}
+.right .right-location-button h2 {
+  font-family: var(--secondary-font);
+  font-size: 14px;
+}
+/* right end */
+
+/* main section start */
+section {
+  height: 100dvh;
+  background-image: url("assets/weather/sunny\ weather\ bg.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.main {
+  display: grid;
+  grid-template-columns: 1fr 1fr 3fr 1fr;
+  column-gap: 20px;
+  padding: 10px;
+}
+.main-col-past,
+.main-col-future,
+.main-col-today {
+  display: flex;
+  flex-direction: column;
+  background: var(--secondary-white-transparance);
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+  padding-left: 10px;
+  align-items: start;
+  border-radius: 4px;
+}
+.main-col-past .past-title h2,
+.main-col-future .future-title h2,
+.main-col-today .today-title h2 {
+  font-size: 18px;
+  pointer-events: none;
+  font-family: var(--secondary-font);
+  text-decoration: underline;
+}
+
+/* forcast main start */
+.main-col-forcast {
+  position: relative;
+  background: var(--secondary-white-transparance);
+  border-radius: 4px;
+}
+.forcast-main {
+  height: 150px;
+}
+.forcast-main h2 {
+  font-family: var(--secondary-font);
+  position: absolute;
+  left: 20px;
+  text-decoration: underline;
+}
+.forcast-main #city {
+  position: absolute;
+  left: 220px;
+  text-decoration: none;
+  top: 10px;
+  font-size: 14px;
+}
+.main-col-forcast .forcast-main {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+.main-col-forcast .forcast-main-left .date {
+  position: absolute;
+  top: 50px;
+  left: 20px;
+  display: flex;
+  font-size: 12px;
+  font-family: var(--normal-font);
+  font-weight: 500;
+}
+.main-col-forcast .forcast-main-left .temperature {
+  position: absolute;
+  left: 20px;
+  top: 60px;
+  text-decoration: none;
+  display: flex;
+  font-size: 45px;
+  font-family: var(--normal-font);
+  font-weight: 500;
+}
+.main-col-forcast .forcast-main-left .status {
+  position: absolute;
+  left: 20px;
+  top: 120px;
+  display: flex;
+  font-size: 15px;
+  font-family: var(--normal-font);
+  font-weight: 500;
+}
+
+.forcast-main-right {
+  align-content: center;
+}
+.forcast-main-right img {
+  height: 100px;
+  width: 100px;
+}
+/* forcast main end */
+
+/* air and sunrise start */
+.air-sunrise {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+/* air quality start */
+.air-quality-index {
+  background: var(--secondary-white);
+  margin: 10px;
+  border-radius: 10px;
+}
+.air-quality-index .air-top-section {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+.air-top-section .air-title h4,
+.air-status h4 {
+  font-family: var(--normal-font);
+  font-weight: 400;
+  font-size: 14px;
+}
+.air-status .air-quality {
+  padding: 5px 10px;
+  color: var(--white);
+  border-radius: 20px;
+}
+
+.air-qualities {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 10px;
+  gap: 20px;
+}
+.air-qualities .air-quality-card h4 {
+  font-size: 12px;
+  font-family: var(--normal-font);
+  font-weight: 500;
+}
+.air-qualities .air-quality-card h2 {
+  font-size: 20px;
+  font-family: var(--normal-font);
+  font-weight: 600;
+}
+/* air quality end */
+/* sunrise and sunset start */
+.sunset-sunrise {
+  display: block;
+  background: var(--secondary-white);
+  border-radius: 10px;
+  margin: 10px;
+}
+.sunset-sunrise .sunset-sunrise-title {
+  font-size: 14px;
+  padding: 10px;
+  font-family: var(--normal-font);
+  font-weight: 400;
+}
+.sunset-sunrise-block {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.sunrise,
+.sunset {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 10px;
+}
+.sunrise .sunrise-text h2,
+.sunset .sunset-text h2 {
+  font-size: 24px;
+  font-family: var(--normal-font);
+  font-weight: 600;
+}
+.sunrise .sunrise-text h4,
+.sunset .sunset-text h4 {
+  font-size: 14px;
+  font-weight: 500;
+  font-family: var(--normal-font);
+}
+/* sunrise and sunset end */
+/* air and sunrise end */
+/* weather parameters start */
+.weather-parameters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.weather-parameters .parameter {
+  display: flex;
+  flex-direction: column;
+  background: var(--secondary-white);
+  margin: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  gap: 10px;
+}
+.parameter h2 {
+  font-size: 12px;
+  font-family: var(--normal-font);
+  font-weight: 500;
+}
+.parameter .parameter-logo {
+  display: flex;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px;
+}
+.parameter .parameter-logo img {
+  height: 20px;
+  width: 20px;
+}
+.parameter h4 {
+  font-size: 18px;
+  font-family: var(--normal-font);
+  font-weight: 500;
+}
+
+/* weather parameters end */
+/* main section end */
+
+/* Skeleton base */
+.skeleton * {
+  background-color: #e0e0e0;
+  border-radius: 6px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Animated shimmer effect */
+.skeleton::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -150px;
+  width: 100px;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.5),
+    transparent
+  );
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    left: -150px;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+/* Air-quality skeleton cards */
+.air-quality-card-skeleton {
+  width: 77px;
+  height: 43px;
+}
+
+/* Weather parameter skeleton cards */
+.parameter-skeleton {
+  width: 88px;
+  height: 65px;
+  margin: 10px;
+}

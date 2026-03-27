@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- css plugins -->
+    <link rel="stylesheet" href="style.css" />
+    <title>MausamKastoCha</title>
+  </head>
+  <body>
+    <header>
+      <div class="main-header">
+        <div class="left">
+          <div class="left-header-logo">
+            <img src="assets/logos/logo.png" alt="MausamKastoCha main logo" />
+          </div>
+          <div class="left-header-text">
+            <h2>MausamKastoCha</h2>
+          </div>
+        </div>
+        <div class="middle">
+          <div class="middle-search">
+            <input type="text" name="search" id="search" spellcheck="false" />
+          </div>
+          <div class="search-logo">
+            <button type="submit" id="search-btn">
+              <img src="assets/logos/search.png" alt="search logo" srcset="" />
+            </button>
+          </div>
+        </div>
+        <div class="right">
+          <a href="#">
+            <div class="right-location-button">
+              <img src="assets/logos/map.png" alt="current location" />
+              <h2>Current Location</h2>
+            </div>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <div class="main">
+        <div class="main-col-past">
+          <div class="past-title">
+            <h2>Past Weathers</h2>
+          </div>
+          <div class="past-weather-forcast">
+            <table>
+              <tr>
+                <td>25 oct</td>
+                <td>40℃</td>
+                <td>Sunny</td>
+              </tr>
+              <tr>
+                <td>24 oct</td>
+                <td>20℃</td>
+                <td>Rainy</td>
+              </tr>
+              <tr>
+                <td>24 oct</td>
+                <td>20℃</td>
+                <td>windy</td>
+              </tr>
+              <tr>
+                <td>24 oct</td>
+                <td>20℃</td>
+                <td>sunny</td>
+              </tr>
+              <tr>
+                <td>24 oct</td>
+                <td>20℃</td>
+                <td>Rainy</td>
+              </tr>
+              <tr>
+                <td>24 oct</td>
+                <td>20℃</td>
+                <td>stromy</td>
+              </tr>
+              <tr>
+                <td>24 oct</td>
+                <td>20℃</td>
+                <td>Rainy</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="main-col-future">
+          <div class="future-title">
+            <h2>Future Weathers</h2>
+          </div>
+          <div class="future-weather-forcast">
+            <table>
+              <tr>
+                <td>25 oct</td>
+                <td>40℃</td>
+                <td>Sunny</td>
+              </tr>
+              <tr>
+                <td>24 oct</td>
+                <td>20℃</td>
+                <td>Rainy</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="main-col-forcast">
+          <!-- main forcast start -->
+          <div class="forcast-main">
+            <h2>Todays Highlight</h2>
+            <h2 id="city">kathmadu</h2>
+            <div class="forcast-main-left">
+              <h4 class="date">27 october</h4>
+              <h2 class="temperature" id="temperature">25℃</h2>
+              <h4 class="status" id="weather_status">Sunny</h4>
+            </div>
+            <div class="forcast-main-right">
+              <img src="assets/weather/sunny.png" alt="forcast status" />
+            </div>
+          </div>
+          <!-- main forcast end -->
+
+          <!-- air-sunrise start -->
+          <div class="air-sunrise">
+            <!-- Air quality index start -->
+            <div class="air-quality-index">
+              <div class="air-top-section">
+                <div class="air-title">
+                  <h4>Air Quality index</h4>
+                </div>
+                <div class="air-status">
+                  <h4 class="air-quality good">Good</h4>
+                </div>
+              </div>
+              <!-- air qualities cards start -->
+              <div class="air-qualities" id="air-qualities">
+                <div class="air-qualities skeleton" id="air-qualities-skeleton">
+                  <div class="air-quality-card-skeleton"></div>
+                  <div class="air-quality-card-skeleton"></div>
+                  <div class="air-quality-card-skeleton"></div>
+                  <div class="air-quality-card-skeleton"></div>
+                  <div class="air-quality-card-skeleton"></div>
+                  <div class="air-quality-card-skeleton"></div>
+                  <div class="air-quality-card-skeleton"></div>
+                  <div class="air-quality-card-skeleton"></div>
+                </div>
+              </div>
+              <!-- air qualities cards end -->
+            </div>
+            <!-- Air quality index end -->
+
+            <!--sunset and sunrise start -->
+
+            <div class="sunset-sunrise">
+              <h2 class="sunset-sunrise-title">Sunrise & Sunset</h2>
+              <div class="sunset-sunrise-block">
+                <!-- sunrise start -->
+                <div class="sunrise">
+                  <div class="sunrise-logo">
+                    <img src="assets/weather/sunrise.png" alt="sunrise logo" />
+                  </div>
+                  <div class="sunrise-text">
+                    <h2>Sunrise</h2>
+                    <h4>07:05AM</h4>
+                  </div>
+                </div>
+                <!-- sunrise end -->
+
+                <div class="sunset">
+                  <div class="sunset-logo">
+                    <img src="assets/weather/sunset.png" alt="sunset logo" />
+                  </div>
+                  <div class="sunset-text">
+                    <h2>Sunset</h2>
+                    <h4>06:05PM</h4>
+                  </div>
+                </div>
+              </div>
+              <!--sunset and sunrise end -->
+            </div>
+          </div>
+          <!-- air-sunrise end -->
+          <!-- weather parameters start -->
+          <div class="weather-parameters" id="weather-parameters">
+            <!-- Weather parameters skeleton -->
+            <div
+              class="weather-parameters skeleton"
+              id="weather-parameters-skeleton"
+            >
+              <div class="parameter-skeleton"></div>
+              <div class="parameter-skeleton"></div>
+              <div class="parameter-skeleton"></div>
+              <div class="parameter-skeleton"></div>
+            </div>
+          </div>
+          <!-- weather parameters end -->
+        </div>
+
+        <!-- main forcast end -->
+        <!-- main-col today start -->
+        <div class="main-col-today">
+          <div class="today-title">
+            <h2>Today at</h2>
+          </div>
+          <div class="today-weather-forcast">
+            <table>
+              <tr>
+                <td>12AM :</td>
+                <td>40℃</td>
+                <td>Sunny</td>
+              </tr>
+              <tr>
+                <td>2APM :</td>
+                <td>10℃</td>
+                <td>Rainy</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <!-- main-col today end -->
+      </div>
+    </section>
+
+    <!-- script plugins -->
+    <script src="script.js"></script>
+  </body>
+</html>
